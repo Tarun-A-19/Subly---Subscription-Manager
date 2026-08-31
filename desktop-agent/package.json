@@ -1,0 +1,30 @@
+{
+  "name": "subly-desktop-agent",
+  "version": "1.0.0",
+  "description": "Subly Desktop Time Tracker — silently tracks subscription app usage from system tray",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "active-win": "^8.1.0",
+    "axios": "^1.6.0",
+    "sql.js": "^1.10.0",
+    "electron-store": "^8.1.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.subly.desktop-agent",
+    "productName": "Subly Tracker",
+    "mac": {
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

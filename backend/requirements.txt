@@ -1,0 +1,31 @@
+# 1. Core Server
+fastapi
+uvicorn[standard]
+structlog
+slowapi
+secure
+pydantic-settings
+
+# 2. Database & ORM
+sqlalchemy
+alembic
+psycopg2-binary
+asyncpg
+
+# 3. Analytics Engine
+pandas
+numpy
+scikit-learn
+statsmodels
+
+# 4. Security & Auth
+pyjwt
+passlib[bcrypt]
+python-jose[cryptography]
+redis
+
+# 5. Integrations
+google-api-python-client
+google-auth-oauthlib
+httpx
+python-multipart

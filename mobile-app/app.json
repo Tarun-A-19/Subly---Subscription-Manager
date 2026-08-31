@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Subly",
+    "slug": "subly-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "splash": {
+      "backgroundColor": "#0A0E1A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.subly.tracker",
+      "infoPlist": {
+        "NSUserTrackingUsageDescription": "Subly tracks app usage to detect zombie subscriptions you are paying for but not using.",
+        "UIBackgroundModes": [
+          "fetch",
+          "processing"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.subly.tracker",
+      "permissions": [
+        "android.permission.PACKAGE_USAGE_STATS"
+      ]
+    },
+    "plugins": [
+      "expo-background-fetch",
+      "expo-secure-store"
+    ],
+    "extra": {
+      "backendUrl": "http://localhost:8000"
+    }
+  }
+}

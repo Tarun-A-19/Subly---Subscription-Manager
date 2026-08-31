@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+.npm
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.env.*
+.venv/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+backend/sqlite.db
+
+# Electron
+release/
+out/
+dist-electron/
+
+# General
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
